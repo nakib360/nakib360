@@ -1,94 +1,94 @@
-<h1 align="center">Hi, I'm Muhammad Nakib Uddin</h1>
-<h3 align="center">Passionate MERN Stack Developer from Bangladesh</h3>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c6cff,100:22d3ee&height=180&section=header&text=Muhammad%20Nakib%20Uddin&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Chattogram%2C%20Bangladesh&descAlignY=58&descSize=16" alt="header"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=7C6CFF&center=true&vCenter=true&width=620&lines=I+build+things+people+actually+use.;React+%C2%B7+Node.js+%C2%B7+MongoDB+%E2%80%94+end+to+end.;Fixing+broken+AI-built+websites+is+my+superpower.;Constantly+turning+coffee+into+code.+%E2%98%95" alt="Typing SVG"/></a>
+
+<p>
+  <a href="https://nakib-360.web.app/"><img src="https://img.shields.io/badge/Portfolio-nakib--360.web.app-7c6cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.fiverr.com/nakib360"><img src="https://img.shields.io/badge/Fiverr-nakib360-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
+  <a href="mailto:fliptechofficial@gmail.com"><img src="https://img.shields.io/badge/Email-fliptechofficial%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=nakib360&label=Profile%20views&color=7c6cff&style=for-the-badge" alt="Profile views"/>
+</p>
+
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nakib360&label=Profile%20views&color=0e75b6&style=flat" alt="nakib360" />
-</p>
+## 👋 Hey, I'm Nakib
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=nakib360&theme=onedark&margin-w=10&margin-h=10" alt="nakib360 trophies" />
-  </a>
-</p>
+I'm a **full-stack developer from Halishahar, Chattogram** who learns by shipping. In under two years I've pushed **59 public repositories** — from my first toggle button to full MERN apps, AI tools, and a study player I use every day for my own university admission prep.
 
----
+I don't just write code that works. I obsess over the details people feel: the padding that's 2px off, the animation that jumps, the button that glows when it shouldn't. If it's on the screen, it should feel right.
 
-### About Me  
-- Currently learning **Next.js & TypeScript**  
-- Ask me about **MERN Stack, React, Node.js, MongoDB, Firebase**  
-- Goal: To become a **Full-Stack Developer** at Google  
-- Reach me at **fliptechofficial@gmail.com**  
-- Portfolio: [nakib-360.web.app](https://nakib-360.web.app)
+```js
+const nakib = {
+  stack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+  currentlyBuilding: "Tools that make studying and building easier",
+  superpower: "Rescuing broken AI-generated websites (Lovable · Bolt · Cursor · v0)",
+  motto: "Ship it, see it, fix it, make it beautiful.",
+};
+```
 
 ---
 
-### Connect With Me  
-<p align="left">
-  <a href="https://dev.to/nakib360" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="dev.to" height="30" width="40"/>
-  </a>
-  <a href="https://medium.com/@nakib360" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="medium" height="30" width="40"/>
-  </a>
-  <a href="mailto:fliptechofficial@gmail.com" target="_blank">
-    <img src="https://www.svgrepo.com/show/349378/gmail.svg" alt="gmail" height="30" width="40"/>
-  </a>
-</p>
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[YouTube Study Helper](https://github.com/nakib360/Youtube-study-helper)** | Distraction-free study player: custom controls, A-B loop, bookmarks, Bangla voice commands, Pomodoro, streaks & XP, sponsor auto-skip | JavaScript · YouTube API |
+| **[Animated Portfolio](https://github.com/nakib360/my-animated-portfolio)** | My personal portfolio with rich motion design | React · Tailwind CSS |
+| **[The Dragon News](https://github.com/nakib360/the-dragon-news)** | News portal with categories and live content | React · Firebase |
+| **[Gym Website](https://github.com/nakib360/gym-website)** | Fitness business site with a bold, modern UI | HTML · CSS |
+| **[NA AI Server](https://github.com/nakib360/NA-ai-server)** | Backend experiments with AI APIs | Node.js · Express |
 
 ---
 
-### Languages & Tools  
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-  <a href="https://react.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/>
-  </a>
-</p>
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
 
 ---
 
-### GitHub Analytics  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nakib360&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+## 📊 GitHub in Numbers
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nakib360&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nakib360&theme=tokyonight" alt="GitHub Streak Stats" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nakib360&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nakib360&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
 
-<h4 align="center">⭐ Show some love by starring my repositories! ⭐</h4>
+<img src="https://streak-stats.demolab.com?user=nakib360&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+
+</div>
+
+---
+
+## 🎯 Right Now
+
+- 🎓 Preparing for **university admission (A unit — science)** while building in public
+- 🧩 Taking on **AI-website rescue work** — if Lovable/Bolt/Cursor left your site broken, I fix the real code
+- 🌱 Leveling up my full-stack craft, one shipped project at a time
+
+<div align="center">
+
+### 💬 Got a project, a broken AI-built site, or just want to talk code?
+**[Portfolio](https://nakib-360.web.app/) · [Fiverr](https://www.fiverr.com/nakib360) · [fliptechofficial@gmail.com](mailto:fliptechofficial@gmail.com)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:7c6cff&height=110&section=footer" alt="footer"/>
+
+</div>
