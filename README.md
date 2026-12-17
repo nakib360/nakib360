@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c6cff,100:22d3ee&height=180&section=header&text=Muhammad%20Nakib%20Uddin&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Chattogram%2C%20Bangladesh&descAlignY=58&descSize=16" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c6cff,100:22d3ee&height=180&section=header&text=Muhammad%20Nakib%20Uddin&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Bangladesh&descAlignY=58&descSize=16" alt="header"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=7C6CFF&center=true&vCenter=true&width=620&lines=I+build+things+people+actually+use.;React+%C2%B7+Node.js+%C2%B7+MongoDB+%E2%80%94+end+to+end.;Fixing+broken+AI-built+websites+is+my+superpower.;Constantly+turning+coffee+into+code.+%E2%98%95" alt="Typing SVG"/></a>
 
 <p>
   <a href="https://nakib-360.web.app/"><img src="https://img.shields.io/badge/Portfolio-nakib--360.web.app-7c6cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.fiverr.com/nakib360"><img src="https://img.shields.io/badge/Fiverr-nakib360-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
-  <a href="mailto:fliptechofficial@gmail.com"><img src="https://img.shields.io/badge/Email-fliptechofficial%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:nakibuddin.me@gmail.com"><img src="https://img.shields.io/badge/Email-nakibuddin.me%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=nakib360&label=Profile%20views&color=7c6cff&style=for-the-badge" alt="Profile views"/>
 </p>
 
@@ -17,7 +17,7 @@
 
 ## 👋 Hey, I'm Nakib
 
-I'm a **full-stack developer from Halishahar, Chattogram** who learns by shipping. In under two years I've pushed **59 public repositories** — from my first toggle button to full MERN apps, AI tools, and a study player I use every day for my own university admission prep.
+I'm a **full-stack developer from Bangladesh** who learns by shipping. In under two years I've pushed **59 public repositories** — from my first toggle button to full MERN apps and AI tools.
 
 I don't just write code that works. I obsess over the details people feel: the padding that's 2px off, the animation that jumps, the button that glows when it shouldn't. If it's on the screen, it should feel right.
 
@@ -36,11 +36,11 @@ const nakib = {
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[YouTube Study Helper](https://github.com/nakib360/Youtube-study-helper)** | Distraction-free study player: custom controls, A-B loop, bookmarks, Bangla voice commands, Pomodoro, streaks & XP, sponsor auto-skip | JavaScript · YouTube API |
-| **[Animated Portfolio](https://github.com/nakib360/my-animated-portfolio)** | My personal portfolio with rich motion design | React · Tailwind CSS |
-| **[The Dragon News](https://github.com/nakib360/the-dragon-news)** | News portal with categories and live content | React · Firebase |
-| **[Gym Website](https://github.com/nakib360/gym-website)** | Fitness business site with a bold, modern UI | HTML · CSS |
-| **[NA AI Server](https://github.com/nakib360/NA-ai-server)** | Backend experiments with AI APIs | Node.js · Express |
+| **[YouTube Study Helper](https://github.com/nakib360/Youtube-study-helper)** | Distraction-free study player with custom controls | JavaScript · YouTube API |
+| **[Animated Portfolio](https://github.com/nakib360/my-animated-portfolio)** | Personal portfolio with motion design | React · Tailwind CSS |
+| **[The Dragon News](https://github.com/nakib360/the-dragon-news)** | News portal | React · Firebase |
+| **[Gym Website](https://github.com/nakib360/gym-website)** | Fitness business site | HTML · CSS |
+| **[NA AI Server](https://github.com/nakib360/NA-ai-server)** | AI API backend experiments | Node.js · Express |
 
 ---
 
@@ -80,14 +80,13 @@ const nakib = {
 
 ## 🎯 Right Now
 
-- 🎓 Preparing for **university admission (A unit — science)** while building in public
 - 🧩 Taking on **AI-website rescue work** — if Lovable/Bolt/Cursor left your site broken, I fix the real code
 - 🌱 Leveling up my full-stack craft, one shipped project at a time
 
 <div align="center">
 
 ### 💬 Got a project, a broken AI-built site, or just want to talk code?
-**[Portfolio](https://nakib-360.web.app/) · [Fiverr](https://www.fiverr.com/nakib360) · [fliptechofficial@gmail.com](mailto:fliptechofficial@gmail.com)**
+**[Portfolio](https://nakib-360.web.app/) · [Fiverr](https://www.fiverr.com/nakib360) · [nakibuddin.me@gmail.com](mailto:nakibuddin.me@gmail.com)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:7c6cff&height=110&section=footer" alt="footer"/>
 
