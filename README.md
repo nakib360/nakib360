@@ -36,11 +36,8 @@ const nakib = {
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[YouTube Study Helper](https://github.com/nakib360/Youtube-study-helper)** | Distraction-free study player with custom controls | JavaScript · YouTube API |
-| **[Animated Portfolio](https://github.com/nakib360/my-animated-portfolio)** | Personal portfolio with motion design | React · Tailwind CSS |
-| **[The Dragon News](https://github.com/nakib360/the-dragon-news)** | News portal | React · Firebase |
-| **[Gym Website](https://github.com/nakib360/gym-website)** | Fitness business site | HTML · CSS |
-| **[NA AI Server](https://github.com/nakib360/NA-ai-server)** | AI API backend experiments | Node.js · Express |
+| **[HalkaBoard](https://github.com/nakib360/halka-board)** | ~349 KB keyboard (English + Avro Bangla) that always opens on 2 GB RAM phones, with auto-update | Rust · Android |
+| **[Single Thread](https://github.com/nakib360/Single-thread)** | ~225 KB local-VPN firewall — only the foreground app (+ whitelist) gets internet, so low-RAM phones stop freezing when data turns on | Rust · Android |
 
 ---
 
